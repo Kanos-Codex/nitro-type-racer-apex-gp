@@ -1,0 +1,6 @@
+{
+  "name": "Nitro Type Racer: Apex Grand Prix",
+  "description": "High-octane car racing game powered by typing speed. Accelerate by typing fast and accurately, build nitro combos, design custom tracks in the track editor, and compete in live head-to-head multiplayer races.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
